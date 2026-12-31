@@ -25,7 +25,7 @@ Lokal im Projektverzeichnis: `python -m http.server 8000`, dann http://localhost
 ## Bestätigte Inhalte
 Grundlage: ausdrücklicher Website-Auftrag vom 27.10.2026.
 - Virtuelle KI-Künstlerin; Italo Disco / 80s Synthpop / Eurodance.
-- Aktuelle EP: **WE SHOULDN'T BE HERE**, finale Trackliste mit sieben Tracks.
+- Frühere EP: **WE SHOULDN'T BE HERE**, finale Trackliste mit sieben Tracks.
 - **Sommer / Summer 89**: vorübergehend eingestellt (Temporarily discontinued).
 - Die drei vorgegebenen Slogans.
 - Song: **01 – WE SHOULDN'T BE HERE**
@@ -88,3 +88,19 @@ Englisch ist Standard, unabhängig von der Browsersprache. Der Umschalter oben r
 Weitere Sprachen werden später als eigene BCP-47-Einträge mit `dir` und vollständigen `messages` ergänzt; anschließend kommt ein entsprechender `data-language`-Button hinzu. Tunesisch-Arabisch und Algerisch-Arabisch sind noch nicht implementiert. Für diese künftigen Varianten kann `dir: 'rtl'` gesetzt werden; Layout und Übersetzungen sind dann gesondert zu prüfen. Fehlende Schlüssel fallen auf Englisch zurück.
 
 Prüfung ohne zusätzliche Pakete: `node --test tests/i18n.test.cjs`. Der Test prüft Sprachwechsel, Speicherung, ungültige/gesperrte Speicherung, Übersetzungsschlüssel sowie die unveränderten Songtitel und Medien-/Linkadressen.
+
+
+
+## Update 31.12.2026 – Mediterranean Sessions – Vol. 1
+- Neue EP-Auswahl: fünf Titel, sechs Sprachen (EN, FR, CA, DE, ES, tunesisches Arabisch/Derja).
+- Neue Stilrichtung: melodischer DnB, Balearic Club, Flamenco und nordafrikanisch inspirierte Klänge; MV2 Club Voice und MV3 Power Voice.
+- Originalcover aus dem Nutzerupload: assets/mediterranean-sessions-vol-1.webp.
+- MVM Records; Konzept: One Sea. Many Cultures. One Voice.
+- Titelauswahl bestätigt. Finales Mastering und offizielles Veröffentlichungsdatum noch offen.
+- Fünf neue, verzögert ladende Suno-Player und Direktlinks aus Embed.txt, zusätzlich zu den unveränderten sieben bisherigen.
+- Sämtliche neuen redaktionellen Texte in EN / DE / FR.
+- 01 – Wings of Neon (DnB Club): https://suno.com/song/4b495f0d-fe9f-4d17-b583-653cf357aa42
+- 02 – Méditerranée en Feu (Oriental DnB Club Mix): https://suno.com/song/c12c8eb5-6d93-4922-9d9f-f19026d90094
+- 03 – From Girona to Barcelona (Flamenco DnB Club Mix): https://suno.com/song/826b6a6b-efd6-457e-9890-2a5a43a60811
+- 04 – Feuer über Ibiza (Oriental Flamenco DnB Club Mix): https://suno.com/song/faee4636-9fe1-4137-96d6-c314e47ff30c
+- 05 – From Carthage to Nefta (Hannibal's Land – Sahara DnB Club Mix): https://suno.com/song/b4f53c81-331d-475c-a62c-81a519c37787
